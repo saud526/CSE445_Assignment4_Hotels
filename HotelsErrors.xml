@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<!-- (1) Root element name is WRONG: "Hotel" instead of "Hotels" -->
+<Hotel>
+
+	<!-- A valid-looking hotel (for contrast) -->
+	<Hotel Rating="4.2">
+		<Name>Westin</Name>
+		<Phone>480-968-8885</Phone>
+		<Phone>800-937-8461</Phone>
+		<Address NearestAirport="Sky Harbor">
+			<Number>11</Number>
+			<Street>E 7th St</Street>
+			<City>Tempe</City>
+			<State>AZ</State>
+			<Zip>85281</Zip>
+		</Address>
+	</Hotel>
+
+	<!-- (2) A required attribute (Address@NearestAirport) is MISSING -->
+	<Hotel>
+		<Name>Missing Airport Attr Hotel</Name>
+		<Phone>480-000-0000</Phone>
+		<Address>
+			<Number>1</Number>
+			<Street>Main St</Street>
+			<City>Tempe</City>
+			<State>AZ</State>
+			<Zip>85281</Zip>
+		</Address>
+	</Hotel>
+
+	<!-- (3) A Phone element is MISSING entirely -->
+	<Hotel>
+		<Name>No Phone Hotel</Name>
+		<Address NearestAirport="Sky Harbor">
+			<Number>2</Number>
+			<Street>Second St</Street>
+			<City>Tempe</City>
+			<State>AZ</State>
+			<Zip>85281</Zip>
+		</Address>
+	</Hotel>
+
+	<!-- (4) An Address element with NO closing tag (malformed) -->
+	<Hotel>
+		<Name>Unclosed Address Hotel</Name>
+		<Phone>480-111-2222</Phone>
+		<Address NearestAirport="Sky Harbor">
+			<Number>3</Number>
+			<Street>Third St</Street>
+			<City>Tempe</City>
+			<State>AZ</State>
+			<Zip>85281</Zip>
+		</Hotel>
+
+	<!-- (5) Two Name elements for one hotel -->
+	<Hotel>
+		<Name>Double Name Hotel</Name>
+		<Name>Extra Name Should Not Exist</Name>
+		<Phone>480-333-4444</Phone>
+		<Address NearestAirport="Sky Harbor">
+			<Number>4</Number>
+			<Street>Fourth St</Street>
+			<City>Tempe</City>
+			<State>AZ</State>
+			<Zip>85281</Zip>
+		</Address>
+	</Hotel>
+
+</Hotel>
+
